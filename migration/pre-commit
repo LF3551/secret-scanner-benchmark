@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -o pipefail
+git diff --cached --no-ext-diff --no-textconv --no-color --src-prefix=a/ --dst-prefix=b/ |
+  betterleaks stdin --git-diff --confidence=high --redact --no-banner

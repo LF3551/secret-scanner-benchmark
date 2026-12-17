@@ -1,0 +1,13 @@
+# true means "skip this file"
+prefilter = '''matchesAny(attributes["path"], [`^fixtures/`])'''
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "internal-service-token"
+description = "Internal service token"
+regex = '''svc_[a-z0-9]{32}'''
+keywords = ["svc_"]
+# true means "drop this finding"
+filter = '''entropy(finding["secret"]) <= 3.5'''

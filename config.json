@@ -1,0 +1,7 @@
+{
+  "repos": {
+    "flask": { "url": "https://github.com/pallets/flask", "commit": "49943b5a94413a530761350f04e896f76e8d620e" },
+    "prometheus": { "url": "https://github.com/prometheus/prometheus", "commit": "dd1907f32a13abbbf594e6206514d1bf70c25c93" },
+    "django": { "url": "https://github.com/django/django", "commit": "7045038d1c888baf7efa694770e04b04fbfbce6b" }
+  }
+}

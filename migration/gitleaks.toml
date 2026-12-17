@@ -1,0 +1,15 @@
+title = "orders service"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "internal-service-token"
+description = "Internal service token"
+regex = '''svc_[a-z0-9]{32}'''
+entropy = 3.5
+keywords = ["svc_"]
+
+[allowlist]
+description = "Fixtures"
+paths = ['''^fixtures/''']
